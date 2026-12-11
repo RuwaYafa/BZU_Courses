@@ -1,1 +1,6 @@
-
+[submodule "Q_Only"]
+	path = COMP233/Exams/Q_Only
+	url = https://github.com/RuwaYafa/Q_Only_Exams.git
+[submodule "test-clone"]
+	path = test-clone
+	url = https://github.com/RuwaYafa/Q_Only_Exams.git
